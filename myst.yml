@@ -1,0 +1,25 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+extends:
+  - https://raw.githubusercontent.com/projectpythia/pythia-config/main/pythia.yml
+project:
+  title: ATM 533 Final Project
+  github: https://github.com/projectpythia/cookbook-template # change to my final project github
+  copyright: '2026'
+  authors:
+    - name: Henry Moskovitz
+      email: hmoskovitz@ualbany.edu
+      orcid: 0009-0008-9875-2409
+      affiliations:
+        - University at Albany, SUNY
+  bibliography: 
+    - references.bib
+  toc:
+    - file: README.md
+    - title: Notebooks
+      children:
+        - file: notebooks/GCOS_albedo_analysis.ipynb
+        - file: notebooks/MODIS_albedo_analysis.ipynb
+    - file: conclusion.md
+site:
+  template: book-theme

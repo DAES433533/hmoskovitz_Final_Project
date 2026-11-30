@@ -1,0 +1,2 @@
+# CONCLUSION
+From my analysis of surface albedo and burned area, I determined that I will need to gather additional supplimental data for my final project. At present, I essentially have a sample of each datatime. If I am to understand how wildfires modify surface albedo, I will need more high resolution data. Specifically, I need a clear map of the area burned to overlay on the surface albedo plots. Defining the area burned will also enable me to create a dataset of albedo values, which I can conduct statistical stests. 

@@ -1,0 +1,1 @@
+import{c as e}from"https://www.atmos.albany.edu/atm533/hmoskovitz//build/_shared/chunk-2NH4LW52.js";var n=e((l,t)=>{function a(i){return{name:"Plain text",aliases:["text","txt"],disableAutodetect:!0}}t.exports=a});export default n();
