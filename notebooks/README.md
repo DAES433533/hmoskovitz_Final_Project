@@ -1,4 +1,6 @@
 HENRY MOSKOVITZ
-HW3
+FINAL PROJECT
 
-The notebooks inside of this directory contain preliminary analysis of surface albedo and burned area data from Earthdata (https://search.earthdata.nasa.gov/search?portal=above). 
+The data analysis and visualizations for this project were conducted in the notebooks:
+GCOS_albedo_analysis.ipynb
+MODIS_albedo_analysis.ipynb

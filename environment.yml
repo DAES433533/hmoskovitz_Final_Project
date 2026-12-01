@@ -1,8 +1,22 @@
-name: cookbook-dev
+name: hmoskovitz-atm533-proto-cookbook-env
+
 channels:
   - conda-forge
+
 dependencies:
-  - python>=3.13
-  - jupyterlab
-  - mystmd
-  - jupyterlab-myst
+  - python=3.12.8
+  - cdsapi=0.7.5
+  - xarray=2025.1.1
+  - rioxarray=0.18.2
+  - rasterio=1.4.3
+  - cartopy=0.24.0
+  - matplotlib=3.10.0
+  - numpy=2.0.2
+  - metpy=1.6.3
+  - scipy=1.15.1
+  - pandas=2.2.3
+  - geopandas=1.0.1
+  - shapely=2.1.2
+  - cmaps=2.0.1
+  - scikit-learn=1.6.1
+  - ipykernel=6.29.5

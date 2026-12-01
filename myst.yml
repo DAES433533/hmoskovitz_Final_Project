@@ -20,6 +20,6 @@ project:
       children:
         - file: notebooks/GCOS_albedo_analysis.ipynb
         - file: notebooks/MODIS_albedo_analysis.ipynb
-    - file: conclusion.md
+#    - file: conclusion.md
 site:
   template: book-theme
